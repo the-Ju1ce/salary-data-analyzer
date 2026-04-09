@@ -1,0 +1,35 @@
+SALARY ANALYSIS RESULTS
+==============================
+
+Average Salary: $94,500.00
+Highest Salary: $112,000.00
+Lowest Salary: $78,000.00
+Median Salary: $94,500.00
+
+Top Paying Jobs:
+ name  salary                       job
+David  112000 Machine Learning Engineer
+Sarah  105000            Data Scientist
+ Anna   99000             OSINT Analyst
+ Mike   97000              Data Analyst
+ John   92000              Data Analyst
+ Lisa   88000             Intel Analyst
+Mason   85000             Intel Analyst
+Chris   78000          Research Analyst
+
+Jobs Above 90k:
+ name  salary                       job
+ John   92000              Data Analyst
+Sarah  105000            Data Scientist
+ Anna   99000             OSINT Analyst
+David  112000 Machine Learning Engineer
+ Mike   97000              Data Analyst
+
+Job Counts:
+job
+Intel Analyst                2
+Data Analyst                 2
+Data Scientist               1
+Research Analyst             1
+OSINT Analyst                1
+Machine Learning Engineer    1
