@@ -33,3 +33,12 @@ Data Scientist               1
 Research Analyst             1
 OSINT Analyst                1
 Machine Learning Engineer    1
+
+Average Salary by Job Title:
+job
+Machine Learning Engineer    112000.0
+Data Scientist               105000.0
+OSINT Analyst                 99000.0
+Data Analyst                  94500.0
+Intel Analyst                 86500.0
+Research Analyst              78000.0
